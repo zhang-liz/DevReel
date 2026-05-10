@@ -1,0 +1,16 @@
+.next
+node_modules
+dist
+out
+
+.env
+.env*.local
+
+storage/uploads/*
+!storage/uploads/.gitkeep
+public/renders/*
+!public/renders/.gitkeep
+
+*.log
+*.tsbuildinfo
+.DS_Store
